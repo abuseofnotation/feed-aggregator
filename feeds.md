@@ -1,4 +1,12 @@
 
+[Product of Sums of Consecutive Unit Fraction Pairs](https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/)
+---
+
+The Aperiodical --- 11/28/2026
+
+Recently on a Finite Group monthly livestream, I set Matthew Scroggs some old puzzles and he came up with computational solutions to these (video here, paywalled). One of the puzzles was the Archimedes Cattle Problem and after the stream I was...
+
+
 [Large numbers and Infinity](https://aperiodical.com/2026/11/large-numbers-and-infinity/)
 ---
 
@@ -269,14 +277,6 @@ Double Maths First Thing dislikes fireworks Hello! My name is Colin and I am a m
 Crooked Timber --- 11/3/2026
 
 An open letter to J K Rowling (November 2026) Dear Ms Rowling I see you have published an update on your June 2020 essay on transgender issues. As you probably recall, I responded to that at the time.1 And here I am again, with a couple of...
-
-
-[Aperiodical News Roundup – October 2026](https://aperiodical.com/2026/11/aperiodical-news-roundup-october-2026/)
----
-
-The Aperiodical --- 11/3/2026
-
-Here’s a round-up of mathematical news from this month we didn’t otherwise cover on the site. Owing to a spam email we got which included the sentence “Given your recent roundup on AI and mathematical proof, I thought this might be of interest”,...
 
 
 [3SUM and APSP and ETH, Oh My!](https://blog.computationalcomplexity.org/feeds/1239647937217788194/comments/default)
