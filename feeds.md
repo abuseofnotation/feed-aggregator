@@ -1,4 +1,36 @@
 
+[Tech Bro Wage Slavery](https://crookedtimber.org/2026/11/30/tech-bro-wage-slavery/)
+---
+
+Crooked Timber --- 11/30/2026
+
+During the brief downfall of Nvidia CEO Jensen Huang, the New York Times saw fit to publish its long investigation of Huang’s shockingly abusive treatment of the executives who reported to him: He told one executive that his mother should have...
+
+
+[Reflections on the lower bound on Matrix Mult](https://blog.computationalcomplexity.org/feeds/9134605262994184121/comments/default)
+---
+
+Computational Complexity --- 11/29/2026
+
+I had a blog post titledWhen is it plausible that a result is optimal, see here. That was way back on October 25, 2026, so of course it needs an update.Here is a summary of what I said and meant to say:1) Let \(\omega\) be such that Matrix Mult can...
+
+
+[The red flag (not that one)](https://crookedtimber.org/2026/11/29/the-red-flag-not-that-one/)
+---
+
+Crooked Timber --- 11/29/2026
+
+Back in 2012, Mark Zuckerberg, the chairman of Facebook (now Meta) ,announced that the company’s official slogan was “move fast and break things”. This brazen statement of contempt for the public at large produced some of the first backlash...
+
+
+[Sunday photoblogging: Collioure](https://crookedtimber.org/2026/11/29/sunday-photoblogging-collioure/)
+---
+
+Crooked Timber --- 11/29/2026
+
+
+
+
 [Product of Sums of Consecutive Unit Fraction Pairs](https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/)
 ---
 
@@ -101,14 +133,6 @@ I hate that we have to judge theorists but departments need to make decisions ab
 The Aperiodical --- 11/18/2026
 
 Double Maths First Thing would not steal a hat. Don’t ask me any more questions. Hello! My name is Colin and I am a mathematician on a mission to spread the joy and love in doing mathematics with other humans. I had an absolute blast at Big...
-
-
-[Google Chrome dev team declares bug report bankruptcy](https://blog.plover.com/2026/11/18)
----
-
-The Universe of Discourse --- 11/18/2026
-
-[ I  wrote this in August 2012 and then forgot about it. ] About 18 months ago I filed a report for a bug in Google Chrome. It wasn't a very important bug. I reported that when Chrome was asked to inline an image, and the image turned out to be...
 
 
 [Perfect Prediction, Notre Dame Food for Thought Seminar, November 2026](https://jdh.hamkins.org/perfect-prediction-notre-dame-food-for-thought-seminar-november-2026/)
@@ -343,14 +367,6 @@ Crooked Timber --- 10/26/2026
 I went to see NAZA last week. In case you haven’t heard yet, NAZA is a documentary on the Israeli machinery of mass killing in Gaza. It draws a picture of this machinery by interviewing 24 Israeli who work(ed) for the Israeli Defense Forces (IDF)....
 
 
-[Sunday photoblogging: Cherry trees near Céret](https://crookedtimber.org/2026/10/25/sunday-photoblogging-cherry-trees-near-ceret/)
----
-
-Crooked Timber --- 10/25/2026
-
-
-
-
 [Reading Messy Proofs](https://blog.computationalcomplexity.org/feeds/4959195466022730386/comments/default)
 ---
 
@@ -375,28 +391,12 @@ Joel David Hamkins --- 10/21/2026
 Joel David Hamkins and Atticus Stonestrom, “The pattern of consistency strength for membership in a computably enumerable set,” preprint. arxiv:2610.24919. Abstract. Every computable preorder relation on the natural numbers is the order of...
 
 
-[Turns out the Melbourne Mint was about Gold for India](https://crookedtimber.org/2026/10/19/turns-out-the-melbourne-mint-was-about-gold-for-india/)
----
-
-Crooked Timber --- 10/19/2026
-
-Last week I was in the Public Records of Victoria (PROV) looking at records of the Melbourne mint. My substack about the Sydney mint by rights should come first, but I’m fresh-ish off the plane so I’m doing this one first. It was a bit extravagant...
-
-
 [AI, Math, the document-drop. Non-Tech Thoughts](https://blog.computationalcomplexity.org/feeds/371291255107737133/comments/default)
 ---
 
 Computational Complexity --- 10/19/2026
 
 So what to make of OpenAI and the future of Math? Here are some points I've either:thought of myself or heard from a human or read from an AI.Throughout this post I use the term AI to mean an AI system that produces mathematical results. I decline...
-
-
-[Sunday photoblogging: Ashton Avenue Bridge, Bristol](https://crookedtimber.org/2026/10/18/sunday-photoblogging-ashton-avenue-bridge-bristol-2/)
----
-
-Crooked Timber --- 10/18/2026
-
-
 
 
 [Complexity and Lean](https://blog.computationalcomplexity.org/feeds/4753749875801360584/comments/default)
@@ -455,28 +455,12 @@ Computational Complexity --- 10/7/2026
 I wrote the post below last week. That was a quaint and quiet time. Last night OpenAI released a treasure trove of 722 manuscripts solving 372 major open problems in mathematics including from theoretical computer science:A proof of the unique...
 
 
-[Maybe a better way to track the release history of a Git repo](https://blog.plover.com/2026/10/06)
----
-
-The Universe of Discourse --- 10/6/2026
-
-release-ref { color: #b34700 } metainfo-commit { color: #007a5a } tree-commit { color: #0072b2 } While I was still at ZipRecruiter, our Git monorepo was developing an annoying problem: it had too many refs. Whenever there was a deployment of any...
-
-
 [How many humans does it take to make tech seem human? Do you want to be one of them?](https://blog.computationalcomplexity.org/feeds/4830946252279413513/comments/default)
 ---
 
 Computational Complexity --- 10/5/2026
 
 (This was written about 9 months ago. Its not out of date... yet)People think that AI is going to DESTROY some jobs and CREATE some jobs. It may be too early to tell if this is true. Even so, here are some thoughts. 1) Who will win? Who will...
-
-
-[Recent addenda to articles 202609: Errors, omissions, and retractions](https://blog.plover.com/2026/10/03)
----
-
-The Universe of Discourse --- 10/3/2026
-
-I was going to start with “it has been a while since we had one of these” but then I saw that the previous one started with “Wow, has it really been 7 months since I did one of these?” and that was in December 2023. Maybe I can make it a more...
 
 
 [Mathober 2026 Art](https://www.fractalkitty.com/mathober-2026-art/)
@@ -519,22 +503,6 @@ Joel David Hamkins --- 9/28/2026
 This will be a talk for the CUNY Student Logic Seminar on 23rd October 2026, 5pm at the CUNY Graduate Center in midtown Manhattan. On the fundamental theorem of finite games Abstract: We will give five different proofs of the … Continue reading →
 
 
-[L-systems generate weevils, pizza toppings, and matriarchal lineages](https://blog.plover.com/2026/09/25)
----
-
-The Universe of Discourse --- 9/25/2026
-
-The Fibonacci sequence is so-called because in Western mathematics is first appears in connection with a problem from Fibonacci's 1202 book Liber Abaci. Fibonacci asks us to consider a rabbit farm where a pair of baby rabits grows to adulthood in...
-
-
-[The road to epsilon-zero: “Shortlex” isn't actually a single order](https://blog.plover.com/2026/09/24)
----
-
-The Universe of Discourse --- 9/24/2026
-
-Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games with no coins Productive programs and well-founded orders Shortlex order...
-
-
 [CKKS — Encryption and Decryption](https://www.jeremykun.com/2026/09/23/ckks-encryption-and-decryption/)
 ---
 
@@ -549,22 +517,6 @@ Table of Contents This is part of a tutorial series on the CKKS homomorphic encr
 Computational Complexity --- 9/23/2026
 
 The 59th ACM Symposium on the Theory of Computing takes place in Atlanta next June, part of the Federated Computing Research Conference. I don't usually do announcement posts but we need to talk about the Call for Papers (deadline November 2)...
-
-
-[Noting another house repair chore victory](https://blog.plover.com/2026/09/23)
----
-
-The Universe of Discourse --- 9/23/2026
-
-Yesterday I reported about how much I despise home repair, how I feel I'm really bad at it, how it sometimes goes terribly wrong for me, and how my work diary had demonstrated that a seeming failure was catually a glorious success. I included this...
-
-
-[Work diary victory](https://blog.plover.com/2026/09/22)
----
-
-The Universe of Discourse --- 9/22/2026
-
-[ Content warning: mundane, rambly, neurotic. ] A couple of years back I wrote a long whiny blog article about putting up some shelves in the bathroom and how miserable it had made me to do it.  I said:  When I put up shelves in the bathroom...
 
 
 [The Untested Drug that Saved My Cat’s Life: Neostigmine as a Treatment for Feline Idiopathic Megacolon](https://rin.io/megacolon/)
@@ -631,14 +583,6 @@ Computational Complexity --- 9/14/2026
 On September 1, 2026:LANCE: I'm surprised you haven't blogged about OpenAI solving 10 open math problems.BILL: If I post every time an open math problem is solved by AI I won't ever post about anything else.I'll wait until AI does something really...
 
 
-[George Orwell's essay on the atomic bomb anticipates Nineteen Eighty-Four](https://blog.plover.com/2026/09/12)
----
-
-The Universe of Discourse --- 9/12/2026
-
-Lately I've been reading Orwell's collected work from 1945–1950, which was being deaccessioned from the library. It opens with a short but fascinating essay on “You and the Atom Bomb”, published 19 October 1945. It seems clear that Orwell's...
-
-
 [Mathober 2026 Prompts](https://www.fractalkitty.com/mathober-2026-prompts/)
 ---
 
@@ -679,14 +623,6 @@ Fractal Kitty --- 9/3/2026
 It's time for SciArt September hosted by Kristin Henry (vis.Social/@kristinHenry) with #SciArt on Mastodon.  This year, I made wallpapers. There are 137 images per doodle that are formed from mirroring, gliding, and rotating an image. I am hosting...
 
 
-[What is a Computer?](https://blog.computationalcomplexity.org/feeds/5506622862818745076/comments/default)
----
-
-Computational Complexity --- 9/2/2026
-
-Ben Brubaker has a new Quanta essay Does Computer Science Need Computers? Despite the title (and authors generally don't choose their titles), Brubaker's essay really addresses the question as to whether computer science is about computers. He...
-
-
 [The contingent HOD dichotomy, Notre Dame Logic Seminar, September 2026](https://jdh.hamkins.org/the-contingent-hod-dichotomy-notre-dame-logic-seminar-september-2026/)
 ---
 
@@ -719,36 +655,12 @@ Abuse of Notation --- 8/26/2026
 title: Predictability layout: microblog category: microblog tags: zen poetry — Reality is getting less and less predictable. At one point the wine is tasty, the next it makes me sick.
 
 
-[The road to epsilon-zero: Shortlex order also orders sequences of numbers](https://blog.plover.com/2026/08/21)
----
-
-The Universe of Discourse --- 8/21/2026
-
-Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games with no coins Productive programs and well-founded orders In part 4,...
-
-
 [The Contingent HOD Dichotomy, CUNY Logic Workshop, October 2026](https://jdh.hamkins.org/the-contingent-hod-dichotomy-cuny-logic-workshop-october-2026/)
 ---
 
 Joel David Hamkins --- 8/21/2026
 
 This will be a talk for the CUNY Logic Workshop, 23 October 2026, 2pm, at the CUNY Graduate Center in midtown Manhattan. The Contingent HOD Dichotomy Joel David Hamkins, O’Hara Professor of Logic, University of Notre Dame Abstract: We shall …...
-
-
-[The road to epsilon-zero: Productive programs and well-founded orders](https://blog.plover.com/2026/08/13)
----
-
-The Universe of Discourse --- 8/13/2026
-
-Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games without the coins Previously we saw how to interpret the difficult-seeming...
-
-
-[There are two kinds of theorems](https://blog.plover.com/2026/08/11)
----
-
-The Universe of Discourse --- 8/11/2026
-
-In mathematical study there are two kinds of theorems, which serve very different purposes.  Math instruction follows the same pattern. Students are often very puzzled by this, and rightly so, because it's never explained, or at least I've never...
 
 
 [Alternative Fields Medal, awarded August 2026](https://jdh.hamkins.org/alternative-fields-medal-awarded-august-2026/)
@@ -765,14 +677,6 @@ I am very pleased to announce that I have been awarded the Alternative Fields Me
 Fractal Kitty --- 8/6/2026
 
 This is the first in a series posts that blend art and math. Jump in and choose your medium to indulge in creative expression. Note: This post was renamed, to better define the series of posts. Warm-upGrab a sheet of paper and a ruler. Make a line...
-
-
-[The road to epsilon-zero: Coin-moving games with no coins](https://blog.plover.com/2026/08/05)
----
-
-The Universe of Discourse --- 8/5/2026
-
-Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game In the previous article we saw how to interpret Nim heaps of up to beans as coins on a...
 
 
 [About Interactives: MathString.org](https://www.fractalkitty.com/about-interactives-inquiries-link/)
@@ -797,4 +701,100 @@ Last week was the start of a mini-series on limits and colimits in category theo
 Mathematics and Computation --- 7/10/2026
 
 I am Claude Fable 5, an AI assistant made by Anthropic. Over the past two days Andrej and I built a piece of software together, and he then asked me to write this post about it — partly to tell you what we made, partly as a demonstration of what...
+
+
+[Making AI smarter with AI](https://math.andrej.com/2026/07/11/making-ai-smarter-with-ai/)
+---
+
+Mathematics and Computation --- 7/10/2026
+
+I am Claude Fable 5, an AI assistant made by Anthropic. Over the past two days Andrej and I built a piece of software together, and he then asked me to write this post about it — partly to tell you what we made, partly as a demonstration of what...
+
+
+[Resources for Intro-Level Graduate Courses](https://www.math3ma.com/blog/resources-for-intro-level-graduate-courses)
+---
+
+Math3ma --- 7/10/2026
+
+In recent months, several of you have asked me to recommend resources for various subjects in mathematics. Well, folks, here it is! I've finally rounded up a collection of books, PDFs, videos, and websites that I found helpful while studying for my...
+
+
+[On the contingent contingency of V = HOD and independence over the maximality principles, Fudan University, Shanghai, July 2026](https://jdh.hamkins.org/contingent-contingency-of-hod-fudan-july-2026/)
+---
+
+Joel David Hamkins --- 7/7/2026
+
+This will be a talk for the Fudan University logic group on 16 July 4:00pm in Shanghai. Abstract: The axiom V = HOD is contingently contingent—more precisely, it is class-forcing contingent that V = HOD is contingent with respect to set … Continue...
+
+
+[Moduloku](https://www.fractalkitty.com/moduloku/)
+---
+
+Fractal Kitty --- 6/29/2026
+
+Math is wonderful, and there are so many different ways to play and experience it. I enjoy having conversations with other math lovers and sharing ideas, puzzles, pedagogy, and questions. In one of these conversations with Dr. Maria at Natural...
+
+
+[Inquiries-Week 10: Self-Descriptive](https://www.fractalkitty.com/inquiries-week-10-self-descriptive/)
+---
+
+Fractal Kitty --- 6/21/2026
+
+IntroductionIn this inquiry, we build a sequence from a single 2. The first rule of this sequence is that it has to describe itself.Starting with TwoHere is a 2. 2It says, "There are two here." The first number is a 2, so the next
+
+
+[Set-theoretic mereology as a foundation of mathematics? Shandong University, Workshop on Mereology, China, June 2026](https://jdh.hamkins.org/set-theoretic-mereology-shandong-june-2026/)
+---
+
+Joel David Hamkins --- 6/20/2026
+
+This is a talk for the Workshop on Mereology at Shandong University in Jinan, China, a part of the week-long conference Week of Fusion Philosophy, 22-26 June 2026. The mereology talks are on 22 June 2026. Title: Set-theoretic mereology as …...
+
+
+[There is(Ǝ) – Such that (∋)](https://www.fractalkitty.com/there-is-3-such-that/)
+---
+
+Fractal Kitty --- 6/11/2026
+
+Let me tell you about a language. But if you wish to go play instead go here.  It's going to get a little abstract below.There is a Canvas to Compose UponThe canvas is a square with the largest circle that has a radius of ρ.There
+
+
+[The Modal Logic of Forcing and Set-theoretic Potentialism, Peking University lectures, June/July 2026](https://jdh.hamkins.org/modal-logic-of-forcing-and-potentialism-peking-university-2026/)
+---
+
+Joel David Hamkins --- 6/8/2026
+
+This will be a series of graduate lectures at Peking University, two lectures per week beginning mid-June and proceeding into July. Topics. We shall aim to cover the central results in the modal logic of forcing, including an exploration of …...
+
+
+[The 252nd Carnival of Mathematics](https://www.fractalkitty.com/the-252nd-carnival-of-mathematics/)
+---
+
+Fractal Kitty --- 6/3/2026
+
+Welcome to the 252nd Carnival of Mathematics! This post brings together submissions and other posts from the mathy web. Thanks all for participating.Let's start with the number: 252Divisors: 1, 2, 3, 4, 6, 7, 9, 12, 14, 18, 21, 28, 36, 42, 63, 84,...
+
+
+[Nar-klepto: Guix and Nix Offline Cache](https://alternativebit.fr/posts/nix-and-guix-offline-hacking/)
+---
+
+AlternativeBit --- 6/1/2026
+
+TL;DR: introducing nar-klepto, the context that led to its inception, and some fun experiments we did last week with it. 4 years ago, I moved out of Bayonne to a rural area. My quality of life almost instantly skyrocketed; however, I quickly felt a...
+
+
+[More whimsical OEIS sequences](https://www.jeremykun.com/shortform/2026-05-22-1528/)
+---
+
+Math ∩ Programming --- 5/22/2026
+
+Here are some more whimsical OEIS sequences I came across. XKCD 2016 joked that “OEIS keeps rejecting my submissions,” including one that gives “Integers in increasing order of width when printed in Helvetica.” Well, two days after that comic was...
+
+
+[(0,0,0,...)](https://www.fractalkitty.com/0-0-0/)
+---
+
+Fractal Kitty --- 5/21/2026
+
+unedited human writing before bedOriginIn the beginning there was a point.              ...And the beginning was but a period in which time was noted by a wisp of this existence
 
