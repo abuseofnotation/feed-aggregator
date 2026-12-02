@@ -1,4 +1,20 @@
 
+[Double Maths First Thing: Issue 75](https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/)
+---
+
+The Aperiodical --- 12/2/2026
+
+Double Maths First Thing will say this ohmly once Hello! My name is Colin and I am a mathematician on a mission to spread the joy of doing maths for the sake of it and working things out because we can. Right now I’m trying to shake an annoyingly...
+
+
+[Carnival of Maths 257](https://aperiodical.com/2026/12/carnival-of-maths-257/)
+---
+
+The Aperiodical --- 12/1/2026
+
+The next issue of the Carnival of Mathematics, rounding up blog posts from the month of November 2026, is now online courtesy of Storm Bear. The Carnival rounds up maths blog posts from all over the internet, including some from our...
+
+
 [Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE](https://www.jeremykun.com/shortform/2026-11-30-1600/)
 ---
 
@@ -279,14 +295,6 @@ Crooked Timber --- 11/8/2026
 
 
 
-[Podcasting about: Unapologetic Mathematicians podcast](https://aperiodical.com/2026/11/podcasting-about-unapologetic-mathematicians-podcast/)
----
-
-The Aperiodical --- 11/6/2026
-
-In this series of posts, we’ll be featuring mathematical podcasts from all over the internet, by speaking to the creators of the podcast and asking them about what they do. We spoke to Hope Duncan, who’s the creator of the Unapologetic...
-
-
 [Creating Worlds: Runes and Spells](https://www.fractalkitty.com/creating-worlds-runes-and-spells/)
 ---
 
@@ -309,14 +317,6 @@ Measuring what chronic illnesses share, and what makes them different: one nervo
 Computational Complexity --- 11/4/2026
 
 When the Clay Mathematics Institute announced the Millennium Prize Problems back in 2000, we joked that if you proved P = NP, you wouldn't only get the $1 million prize for solving P v NP, but you would get $7 million since you could use P = NP to...
-
-
-[Double Maths First Thing: Issue 71](https://aperiodical.com/2026/11/double-maths-first-thing-issue-71/)
----
-
-The Aperiodical --- 11/4/2026
-
-Double Maths First Thing dislikes fireworks Hello! My name is Colin and I am a mathematician on a mission to spread the joy and delight in mathematical thinking and practice. This week I am mainly rehearsing my Big MathsJam talk and seeing what I...
 
 
 [An open letter to JK Rowling from Sophie Grace Chappell](https://crookedtimber.org/2026/11/03/an-open-letter-to-jk-rowling-from-sophie-grace-chappell/)
