@@ -1,4 +1,12 @@
 
+[Uneasy Lies the Head that Wears the Crown](https://blog.computationalcomplexity.org/feeds/284568056107691112/comments/default)
+---
+
+Computational Complexity --- 12/3/2026
+
+Not all doors are ready to open. Image courtesy of Cliff Pickover.With the proof of the Riemann Hypothesis, the P v NP problem takes its place as the biggest open problem in all of mathematics (if you disagree, that's why we have a comment section)...
+
+
 [Double Maths First Thing: Issue 75](https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/)
 ---
 
@@ -677,14 +685,6 @@ Are you ready? October is right around the corner and you know what that means? 
 Computational Complexity --- 9/10/2026
 
 I was working on this week's post on Lean after reading Kevin Hartnett's book The Proof in the Code: How a Truth Machine Is Transforming Math and AI. And then yesterday OpenAI announced a solution to Navier-Stokes, one of the Millennium problems....
-
-
-[Richard Stearns (1936-2026)](https://blog.computationalcomplexity.org/feeds/6658559765577405589/comments/default)
----
-
-Computational Complexity --- 9/4/2026
-
-Richard Stearns (right) and Juris Hartmanis in May 1963. The main theorem from their seminal paper is on the blackboard. Stearns sent Lance this picture to help celebrate the 50th anniversary of the paper.Richard Stearns died on August 29, 2026....
 
 
 [Updates on HEIR, the homomorphic encryption compiler project](https://www.jeremykun.com/2026/09/04/updates-on-heir-homomorphic-encryption/)
