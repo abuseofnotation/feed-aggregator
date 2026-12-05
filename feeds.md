@@ -1,4 +1,20 @@
 
+[Occasional paper: Radiation](https://crookedtimber.org/2026/12/04/occasional-paper-radiation/)
+---
+
+Crooked Timber --- 12/4/2026
+
+I picked this paper for two reasons. One is this absolutely gorgeous graphic:  Take a moment to click and expand. Isn’t that fantastic? The other reason is that, years ago, when I was living in the Marianas Islands, the Marianas Kingfisher (#31)...
+
+
+[Scent: A Library of Worlds](https://rin.io/scent/)
+---
+
+Good Fibrations --- 12/4/2026
+
+My dossier of niche perfumes ranked with the scenes they put me in.
+
+
 [Uneasy Lies the Head that Wears the Crown](https://blog.computationalcomplexity.org/feeds/284568056107691112/comments/default)
 ---
 
@@ -391,14 +407,6 @@ Computational Complexity --- 10/26/2026
 (Lance and Bill did a vidcast about the OpenAI Document Drop. See here. My spellcheck thinks that vidcast and OpenAI are not words.)  The Metric TSP problem is TSP where, for all vertices \(x,y,z\),                  \(w(x,z) \le...
 
 
-[NAZA – on being a cog in a machine](https://crookedtimber.org/2026/10/26/naza-on-being-a-cog-in-a-machine/)
----
-
-Crooked Timber --- 10/26/2026
-
-I went to see NAZA last week. In case you haven’t heard yet, NAZA is a documentary on the Israeli machinery of mass killing in Gaza. It draws a picture of this machinery by interviewing 24 Israeli who work(ed) for the Israeli Defense Forces (IDF)....
-
-
 [Reading Messy Proofs](https://blog.computationalcomplexity.org/feeds/4959195466022730386/comments/default)
 ---
 
@@ -789,12 +797,4 @@ This is the first in a series posts that blend art and math. Jump in and choose 
 The Universe of Discourse --- 8/5/2026
 
 Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game In the previous article we saw how to interpret Nim heaps of up to beans as coins on a...
-
-
-[About Interactives: MathString.org](https://www.fractalkitty.com/about-interactives-inquiries-link/)
----
-
-Fractal Kitty --- 7/31/2026
-
-Note: this post has been updated. MathString.org is the same site as inquiries.link. The domain has been updated to better work with internet filters.I would like to start this post with a thank you to members of this site for making both this blog...
 
