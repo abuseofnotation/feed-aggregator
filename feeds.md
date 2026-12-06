@@ -1,4 +1,20 @@
 
+[When is it plausible that a result is optimal?](https://blog.computationalcomplexity.org/feeds/6782882136437862707/comments/default)
+---
+
+Computational Complexity --- 12/5/2026
+
+(Lance and Bill did a vidcast about the OpenAI Document Drop. See here. My spellcheck thinks that vidcast and OpenAI are not words.)  The Metric TSP problem is TSP where, for all vertices \(x,y,z\),                  \(w(x,z) \le...
+
+
+[Aperiodical News Roundup – November 2026](https://aperiodical.com/2026/12/aperiodical-news-roundup-november-2026/)
+---
+
+The Aperiodical --- 12/5/2026
+
+Here’s a round-up of mathematical news from this month we didn’t otherwise cover on the site. There have been dramatic developments in the Riemann Hypothesis sphere (which is not the same thing as the Riemann sphere). On team computer, Levent...
+
+
 [Occasional paper: Radiation](https://crookedtimber.org/2026/12/04/occasional-paper-radiation/)
 ---
 
@@ -263,14 +279,6 @@ Computational Complexity --- 11/11/2026
 Each fall I try to predict the upcoming job market for theoretical computer science faculty and give suggestions to those pursuing these positions. Last year I wrote that we should get set for a rocky ride, with AI’s disruption of computer science,...
 
 
-[Double Maths First Thing: Issue 72](https://aperiodical.com/2026/11/double-maths-first-thing-issue-72/)
----
-
-The Aperiodical --- 11/11/2026
-
-Double Maths First Thing has two more sleep until Big MathsJam Hello! My name is Colin and I am a mathematician on a mission to spread the joy and delight in doing maths, solving problems, and thinking really hard. Big MathsJam is almost upon us –...
-
-
 [Armistice Day, #109](https://crookedtimber.org/2026/11/11/armistice-day-109/)
 ---
 
@@ -397,14 +405,6 @@ Last week, my partner and I performed a familiar ritual of modern co-parenting: 
 Abuse of Notation --- 10/28/2026
 
 Due to the way that our medium functions, we writers have a natural tendency to write about things which people have already written about. This leaves a huge chunk of our job undone — there are a million lines written about rulers, military...
-
-
-[When is it plausible that a result is optimal?](https://blog.computationalcomplexity.org/feeds/6782882136437862707/comments/default)
----
-
-Computational Complexity --- 10/26/2026
-
-(Lance and Bill did a vidcast about the OpenAI Document Drop. See here. My spellcheck thinks that vidcast and OpenAI are not words.)  The Metric TSP problem is TSP where, for all vertices \(x,y,z\),                  \(w(x,z) \le...
 
 
 [Reading Messy Proofs](https://blog.computationalcomplexity.org/feeds/4959195466022730386/comments/default)
