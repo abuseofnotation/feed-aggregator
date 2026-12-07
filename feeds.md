@@ -1,4 +1,36 @@
 
+[Matching Upper and Lower Bounds on Discrete Envy-Free Cake Cutting!](https://blog.computationalcomplexity.org/feeds/8202862106057224147/comments/default)
+---
+
+Computational Complexity --- 12/7/2026
+
+\(n\) people want to divide a cake, and they each have their own view of what parts are valuable.They want to divide it so that everyone thinks they have the biggest piece (or tied) which is called an envy-free divisionBIG NEWS1) There is a...
+
+
+[Naomi Klein and Astra Taylor on End Times Fascism](https://crookedtimber.org/2026/12/06/naomi-klein-and-astra-taylor-on-end-times-fascism/)
+---
+
+Crooked Timber --- 12/6/2026
+
+The book End Times Fascism by Naomi Klein and Astra Taylor (a former Timberite) has rightly received a lot of media attention. It is an urgent book describing and interpreting our current times, in particular the similarities between three...
+
+
+[Going Underground](https://aperiodical.com/2026/12/going-underground/)
+---
+
+The Aperiodical --- 12/6/2026
+
+This short story is an excerpt from Perspective, a fiction project written by Simon Hubbert and Colin Beveridge. Robert didn’t come into the cafe with Nancy. For reasons that made no sense to Nancy, her brother was trying very hard not to hear Last...
+
+
+[Sunday photoblogging: Pézenas shadow](https://crookedtimber.org/2026/12/06/sunday-photoblogging-pezenas-shadow/)
+---
+
+Crooked Timber --- 12/6/2026
+
+
+
+
 [When is it plausible that a result is optimal?](https://blog.computationalcomplexity.org/feeds/6782882136437862707/comments/default)
 ---
 
@@ -239,14 +271,6 @@ Crooked Timber --- 11/17/2026
 Amid all the doomsaying and soul-searching about what AI will do to academia, here is a positive story (and I know it’s a luxury position to have such small classes, and this cohort was particularly engaged and collaborative). I taught in a history...
 
 
-[I can’t believe it’s 1!](https://aperiodical.com/2026/11/i-cant-believe-its-1/)
----
-
-The Aperiodical --- 11/16/2026
-
-At this year’s MathsJam Gathering, I gave a talk about the number 1. Here’s the recording: The talk was a bit quick, due to having to fit in 5 minutes, so I thought I’d put a bit of writing here that you can stare at in your own time. You might...
-
-
 [A More Impressive Use of AI than Proving the Unique Game Conjecture](https://blog.computationalcomplexity.org/feeds/8785625913510631891/comments/default)
 ---
 
@@ -375,28 +399,12 @@ Crooked Timber --- 11/1/2026
 One of the recurring themes of the 2024 election campaign was the argument that “democracy is on the ballot”. Trump had attempted to overthrow US democracy, and regularly mused about the desirability of dictatorship, but had nevertheless been...
 
 
-[Occasional (Halloween) paper:  A mother gives her all](https://crookedtimber.org/2026/10/31/occasional-halloween-paper-a-mother-gives-her-all/)
----
-
-Crooked Timber --- 10/31/2026
-
-“Spiders don’t socialise. Spiders don’t work together. Spiders don’t hunt as packs. Spiders don’t use tools. Spiders don’t organise large structures. “Because if they did, we’d all be dead.” — As it turns out, this isn’t quite correct. Some...
-
-
 [The Exponential Time Refutation](https://blog.computationalcomplexity.org/feeds/3254656705984379798/comments/default)
 ---
 
 Computational Complexity --- 10/30/2026
 
 In this week's big news (though it's only Wednesday), OpenAI announced a proof that the exponential-time hypothesis is false, with a Lean proof. Later Anthropic released their own paper. Ryan O'Donnell and Shiva Kintali posted follow-up proofs,...
-
-
-[I’d rather drop the balls myself](https://crookedtimber.org/2026/10/29/id-rather-drop-the-balls-myself/)
----
-
-Crooked Timber --- 10/29/2026
-
-Last week, my partner and I performed a familiar ritual of modern co-parenting: I told him that I felt overburdened by mental labor, and we made a plan to adjust. The logistical work of managing our kids’ lives has recently ramped up steeply, and...
 
 
 [An Obituary for Iliya and Milka](http://abuseofnotation.github.io/obituary/)
@@ -685,14 +693,6 @@ Lately I've been reading Orwell's collected work from 1945–1950, which was bei
 Fractal Kitty --- 9/10/2026
 
 Are you ready? October is right around the corner and you know what that means? Mathober! This years prompts are on the website mathober.com and below. If you are new to Mathober, no worries, you can jump right in. Each day there is a word or...
-
-
-[Navier-Stokes and Lean](https://blog.computationalcomplexity.org/feeds/6472714798888176183/comments/default)
----
-
-Computational Complexity --- 9/10/2026
-
-I was working on this week's post on Lean after reading Kevin Hartnett's book The Proof in the Code: How a Truth Machine Is Transforming Math and AI. And then yesterday OpenAI announced a solution to Navier-Stokes, one of the Millennium problems....
 
 
 [Updates on HEIR, the homomorphic encryption compiler project](https://www.jeremykun.com/2026/09/04/updates-on-heir-homomorphic-encryption/)
