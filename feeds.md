@@ -1,4 +1,20 @@
 
+[Superdominoes: a MathsJam talk](https://aperiodical.com/2026/12/superdominoes-a-mathsjam-talk/)
+---
+
+The Aperiodical --- 12/7/2026
+
+The core activity at the MathsJam weekend is a series of 5-minute talks on recreational mathematics topics. I gave a talk at the 2026 MathsJam on Superdominoes. My inspiration for this was a book called New Mathematical Pastimes by Percy MacMahon...
+
+
+[Circuitboard Quilts](https://www.jeremykun.com/shortform/2026-12-06-2216/)
+---
+
+Math ∩ Programming --- 12/7/2026
+
+In the Portland art museum, the artist Wally Dion has a piece that is a quilt made of old circuitboards. It’s quite beautiful to see in person. The other day I had an afternoon out with my daughter, who promptly fell asleep on the drive downtown....
+
+
 [Matching Upper and Lower Bounds on Discrete Envy-Free Cake Cutting!](https://blog.computationalcomplexity.org/feeds/8202862106057224147/comments/default)
 ---
 
@@ -229,14 +245,6 @@ I posted this back in 2018, I’m reposting on the news that Voyager 1 has reach
 Computational Complexity --- 11/19/2026
 
 I hate that we have to judge theorists but departments need to make decisions about PhD admission, faculty hiring, tenure and promotion. Artificial intelligence adds new wrinkles to the process. AI makes it easier to prove theorems and write up...
-
-
-[Double Maths First Thing: Issue 73](https://aperiodical.com/2026/11/double-maths-first-thing-issue-73/)
----
-
-The Aperiodical --- 11/18/2026
-
-Double Maths First Thing would not steal a hat. Don’t ask me any more questions. Hello! My name is Colin and I am a mathematician on a mission to spread the joy and love in doing mathematics with other humans. I had an absolute blast at Big...
 
 
 [Google Chrome dev team declares bug report bankruptcy](https://blog.plover.com/2026/11/18)
@@ -789,12 +797,4 @@ I am very pleased to announce that I have been awarded the Alternative Fields Me
 Fractal Kitty --- 8/6/2026
 
 This is the first in a series posts that blend art and math. Jump in and choose your medium to indulge in creative expression. Note: This post was renamed, to better define the series of posts. Warm-upGrab a sheet of paper and a ruler. Make a line...
-
-
-[The road to epsilon-zero: Coin-moving games with no coins](https://blog.plover.com/2026/08/05)
----
-
-The Universe of Discourse --- 8/5/2026
-
-Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game In the previous article we saw how to interpret Nim heaps of up to beans as coins on a...
 
