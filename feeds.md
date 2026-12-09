@@ -1,4 +1,12 @@
 
+[Double Maths First Thing: Issue 76](https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/)
+---
+
+The Aperiodical --- 12/9/2026
+
+Double Maths First Thing must not troll the group chat Hello! My name is Colin and I am a mathematician to spread the joy and delight of doing and thinking about maths. In case you’re interested in the fiction project I’ve been working on with...
+
+
 [Superdominoes: a MathsJam talk](https://aperiodical.com/2026/12/superdominoes-a-mathsjam-talk/)
 ---
 
@@ -221,14 +229,6 @@ Crooked Timber --- 11/22/2026
 Math ∩ Programming --- 11/22/2026
 
 After 20 years, I finally learned what ‘double buffering’ means. In 2006, I took Java programming in high school, and we made games. The book we were learning from had us learn from experience how displayed graphics jitter and tear if you write to...
-
-
-[Building the 400,000th OEIS Sequence: a MathsJam activity](https://aperiodical.com/2026/11/building-the-400000th-oeis-sequence-a-mathsjam-activity/)
----
-
-The Aperiodical --- 11/21/2026
-
-On Saturday night after dinner at the MathsJam weekend, delegates can take part in a variety of activities called Saturday evening tables. At the 2026 event I ran a table ‘Making OEIS Sequence A400000: The city-building sequence’. The city-building...
 
 
 [No planet but this one (repost)](https://crookedtimber.org/2026/11/20/no-planet-but-this-one-repost/)
