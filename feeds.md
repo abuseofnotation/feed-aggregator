@@ -1,4 +1,28 @@
 
+[Walkabout: Getting Tangled](https://www.fractalkitty.com/walkabout-getting-tangled/)
+---
+
+Fractal Kitty --- 12/10/2026
+
+Let's go for a mathematical walkabout together. This is a rough walk through some patterns I've explored, with no destination, but quite a few connections. Bring a notebook and play along. A CastleYou set out in an open meadow with golden grasses...
+
+
+[Cryptography Primer](https://blog.computationalcomplexity.org/feeds/3759666572920574996/comments/default)
+---
+
+Computational Complexity --- 12/9/2026
+
+On December 2, the US National Security Agency advised an immediate transition to post-quantum cryptography. On December 5, OpenAI and Anthropic issued a joint statement:In recent months, while testing unreleased models, researchers at OpenAI and...
+
+
+[Mathematical Monomatching](https://aperiodical.com/2026/12/mathematical-monomatching/)
+---
+
+The Aperiodical --- 12/9/2026
+
+The card game Dobble, popular with people who enjoy shouting out the names of objects before anyone else does, has a surprisingly mathematical underlying structure. Dobble, sold in some places as Spot-It!, consists of a deck of circular cards, each...
+
+
 [Double Maths First Thing: Issue 76](https://aperiodical.com/2026/12/double-maths-first-thing-issue-76/)
 ---
 
@@ -181,14 +205,6 @@ In which David Benjamin takes us on a whistle-stop tour of big numbers, immense 
 The Aperiodical --- 11/26/2026
 
 The MathsJam weekend includes, among many fun mathematical delights, a Competition Competition. Attendees bring and enter a competition of their own design, which other attendees can enter, and the best competitions win prizes. I provided a...
-
-
-[Double Maths First Thing: Issue 74](https://aperiodical.com/2026/11/double-maths-first-thing-issue-74/)
----
-
-The Aperiodical --- 11/25/2026
-
-Double Maths First Thing is doped up on Lemsip Hello! My name is Colin and I am a mathematician on a mission to spread the joy and delight in mathematics, rather than the bug one inevitably gets from going to MathsJam. Since this newsletter is...
 
 
 [VP ≠ VNP](https://blog.computationalcomplexity.org/feeds/232253208386917045/comments/default)
@@ -679,14 +695,6 @@ Joel David Hamkins --- 9/15/2026
 This will be a talk for the new Mathematical Philosophy Seminar here at the University of Notre Dame. Monday, September 21, 2026, 4pm, in Malloy Hall. Title: How the continuum hypothesis could have been a fundamental axiom, one necessary for …...
 
 
-[Math, AI, and the Navier-Stokes Equations](https://blog.computationalcomplexity.org/feeds/8718397106007554624/comments/default)
----
-
-Computational Complexity --- 9/14/2026
-
-On September 1, 2026:LANCE: I'm surprised you haven't blogged about OpenAI solving 10 open math problems.BILL: If I post every time an open math problem is solved by AI I won't ever post about anything else.I'll wait until AI does something really...
-
-
 [George Orwell's essay on the atomic bomb anticipates Nineteen Eighty-Four](https://blog.plover.com/2026/09/12)
 ---
 
@@ -789,12 +797,4 @@ In mathematical study there are two kinds of theorems, which serve very differen
 Joel David Hamkins --- 8/8/2026
 
 I am very pleased to announce that I have been awarded the Alternative Fields Medal in recognition of “Excellence in exposition of mathematics to a popular audience.” The award cites my various books as well as my participation on MathOverflow, …...
-
-
-[Artsy Math: Hailstone Arabesques](https://www.fractalkitty.com/u/)
----
-
-Fractal Kitty --- 8/6/2026
-
-This is the first in a series posts that blend art and math. Jump in and choose your medium to indulge in creative expression. Note: This post was renamed, to better define the series of posts. Warm-upGrab a sheet of paper and a ruler. Make a line...
 
