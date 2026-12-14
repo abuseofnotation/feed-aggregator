@@ -1,4 +1,52 @@
 
+[2026: a very bad year for the global far-right](https://crookedtimber.org/2026/12/14/55944/)
+---
+
+Crooked Timber --- 12/14/2026
+
+There’s been a lot of gloom about recent far-right gains in Spain (Vox becoming junior partner in a rightwing coalition) and Germany (AfD winning government in a small state). But in reality, 2026 has been a bad year for the global far-right, one...
+
+
+[Updates Needed on the Demaine-Gasarch-Hajiaghayi book](https://blog.computationalcomplexity.org/feeds/4684698689269439868/comments/default)
+---
+
+Computational Complexity --- 12/14/2026
+
+For this post, unless otherwise noted, I will assume1) that everything OpenAI and Anthropic claim to have proved was in fact proved, and2) that all of the proofs will eventually be understood by humans.If OpenAI proved a theorem I am referring to,...
+
+
+[You can’t hack gold](https://crookedtimber.org/2026/12/14/you-cant-hack-gold/)
+---
+
+Crooked Timber --- 12/14/2026
+
+This week, when Australia’s retail giants, the postal service and the attorney general’s office were all hacked, I admitted in a Teams meeting at work that I was thinking of popping up the street to get out some cash just in case. One of my truly...
+
+
+[Sunday photoblogging: Paris](https://crookedtimber.org/2026/12/13/sunday-photoblogging-paris-3/)
+---
+
+Crooked Timber --- 12/13/2026
+
+
+
+
+[ε₀ is harder than I thought](https://blog.plover.com/2026/12/12)
+---
+
+The Universe of Discourse --- 12/12/2026
+
+I had a giant brainwave in which I thought I had figured out the countable ordinal , and I started writing a series of articles leading up to it. I got through eight articles and then between the eighth and the ninth I realized that my idea didn't...
+
+
+[The road to epsilon-zero: Oops, I got lost!](https://blog.plover.com/2026/12/12)
+---
+
+The Universe of Discourse --- 12/12/2026
+
+Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games with no coins Productive programs and well-founded orders Shortlex order also orders...
+
+
 [Occasional Macaulay:  Below Flattery](https://crookedtimber.org/2026/12/11/occasional-macaulay-below-flattery/)
 ---
 
@@ -343,22 +391,6 @@ Computational Complexity --- 11/11/2026
 Each fall I try to predict the upcoming job market for theoretical computer science faculty and give suggestions to those pursuing these positions. Last year I wrote that we should get set for a rocky ride, with AI’s disruption of computer science,...
 
 
-[Armistice Day, #109](https://crookedtimber.org/2026/11/11/armistice-day-109/)
----
-
-Crooked Timber --- 11/11/2026
-
-More than a century after the Armistice of 11 November 1918 brought a halt to fighting on the Western Front of the Great War, after a second round of World War, and decades of Cold War the catastrophes it spawned continue, in Ukraine, Iran and...
-
-
-[Care ethics for people, consequentialism for governments, deontology for judges](https://crookedtimber.org/2026/11/10/care-ethics-for-people-consequentialism-for-governments-deontology-for-judges/)
----
-
-Crooked Timber --- 11/10/2026
-
-(Disclaimer: as ought to be obvious, I’m not an academic philosopher and haven’t even read all that widely. But one way or another, everyone needs to think about these questions) I’ve long supported Bob Goodin’s view that utilitarianism (or, more...
-
-
 [Tourist](http://abuseofnotation.github.io/tourist/)
 ---
 
@@ -381,14 +413,6 @@ I was interviewed by Professor Bokai Yao at Peking University on philosophy, mat
 Computational Complexity --- 11/9/2026
 
 LANCE: You should take a break from all the AI stuff and talk about your book!BILL: I will! But it's not my book its co-authored with Erik Demaine and Mohammad Hajiaghayi. The title isComputational Intractability: A Guide to Algorithmic Lower...
-
-
-[Sunday photoblogging: Bristol, floating harbour](https://crookedtimber.org/2026/11/08/sunday-photoblogging-bristol-floating-harbour/)
----
-
-Crooked Timber --- 11/8/2026
-
-
 
 
 [Creating Worlds: Runes and Spells](https://www.fractalkitty.com/creating-worlds-runes-and-spells/)
@@ -671,14 +695,6 @@ Fractal Kitty --- 9/18/2026
 After a rabbit hole of playing with the minimum L-shaped seams of Mrs Perkins' Quilts, I submitted the related sequence to the Online Encyclopedia of Integer Sequences (OEIS) for consideration. Then, I washed, pressed, cut, sewed, ripped stitches,...
 
 
-[AI and Manufacturing Redux](https://blog.computationalcomplexity.org/feeds/3104091057580982964/comments/default)
----
-
-Computational Complexity --- 9/17/2026
-
-ITMS 2026Two years ago I attended the International Manufacturing Technology Show in Chicago's McCormick Place and found a rather limited focus on artificial intelligence among the exhibitors. ITMS is back in town so I went again this week. A quiet...
-
-
 [Rabbit Hole: Minimum L-seams](https://www.fractalkitty.com/rabbit-hole-minimum-l-seams/)
 ---
 
@@ -781,20 +797,4 @@ This will be a talk for the CUNY Logic Workshop, 23 October 2026, 2pm, at the CU
 The Universe of Discourse --- 8/13/2026
 
 Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games without the coins Previously we saw how to interpret the difficult-seeming...
-
-
-[There are two kinds of theorems](https://blog.plover.com/2026/08/11)
----
-
-The Universe of Discourse --- 8/11/2026
-
-In mathematical study there are two kinds of theorems, which serve very different purposes.  Math instruction follows the same pattern. Students are often very puzzled by this, and rightly so, because it's never explained, or at least I've never...
-
-
-[Alternative Fields Medal, awarded August 2026](https://jdh.hamkins.org/alternative-fields-medal-awarded-august-2026/)
----
-
-Joel David Hamkins --- 8/8/2026
-
-I am very pleased to announce that I have been awarded the Alternative Fields Medal in recognition of “Excellence in exposition of mathematics to a popular audience.” The award cites my various books as well as my participation on MathOverflow, …...
 
