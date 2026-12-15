@@ -1,10 +1,10 @@
 
-[2026: a very bad year for the global far-right](https://crookedtimber.org/2026/12/14/55944/)
+[Kind of about the founding of Slough CND (but really about my friend).](https://crookedtimber.org/2026/12/15/kind-of-about-the-founding-of-slough-cnd-but-really-about-my-friend/)
 ---
 
-Crooked Timber --- 12/14/2026
+Crooked Timber --- 12/15/2026
 
-There’s been a lot of gloom about recent far-right gains in Spain (Vox becoming junior partner in a rightwing coalition) and Germany (AfD winning government in a small state). But in reality, 2026 has been a bad year for the global far-right, one...
+I’ve been treating you to a series of vignettes about my distant youth, prompted by one of our graduate students, herself a fiction writer, who had read a couple of memoir-ish CT posts and suggested that I write more of them. I created a substack...
 
 
 [Updates Needed on the Demaine-Gasarch-Hajiaghayi book](https://blog.computationalcomplexity.org/feeds/4684698689269439868/comments/default)
@@ -13,6 +13,14 @@ There’s been a lot of gloom about recent far-right gains in Spain (Vox becomin
 Computational Complexity --- 12/14/2026
 
 For this post, unless otherwise noted, I will assume1) that everything OpenAI and Anthropic claim to have proved was in fact proved, and2) that all of the proofs will eventually be understood by humans.If OpenAI proved a theorem I am referring to,...
+
+
+[2026: a very bad year for the global far-right](https://crookedtimber.org/2026/12/14/55944/)
+---
+
+Crooked Timber --- 12/14/2026
+
+There’s been a lot of gloom about recent far-right gains in Spain (Vox becoming junior partner in a rightwing coalition) and Germany (AfD winning government in a small state). But in reality, 2026 has been a bad year for the global far-right, one...
 
 
 [You can’t hack gold](https://crookedtimber.org/2026/12/14/you-cant-hack-gold/)
@@ -365,14 +373,6 @@ Amid all the doomsaying and soul-searching about what AI will do to academia, he
 Computational Complexity --- 11/15/2026
 
 I have a website devoted to parodies of the song       I am the very model of a modern major general here. So I sometimes look around the web for more. I recently came across                We are the very models of the...
-
-
-[Sunday photoblogging: Hamburg fish and chips](https://crookedtimber.org/2026/11/15/sunday-photoblogging-hamburg-fish-and-chips/)
----
-
-Crooked Timber --- 11/15/2026
-
-
 
 
 [CKKS — Rescaling](https://www.jeremykun.com/2026/11/11/ckks-rescaling/)
