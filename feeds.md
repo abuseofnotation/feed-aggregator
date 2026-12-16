@@ -1,4 +1,28 @@
 
+[Double Maths First Thing: Issue 77](https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/)
+---
+
+The Aperiodical --- 12/16/2026
+
+Double Maths First Thing should probably do some wrapping Hello! My name is Colin and I am a mathematician on a mission to spread the joy and delight of doing maths and taking pleasure in how it affects your mind. Here in Deepest Dorset, we’re...
+
+
+[Sculpture: Mathematical Mycelium – Perch](https://www.fractalkitty.com/sculpture-mathematical-mycelium-perch/)
+---
+
+Fractal Kitty --- 12/16/2026
+
+Imagine a little being made of a mathematical mycelium, formed through knotted layers of connectedness. Within this little life, there is a cavern – a centered space. And from this space, eight hollow arms reach out with their pseudo-sentient...
+
+
+[Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
+---
+
+Math ∩ Programming --- 12/15/2026
+
+Problem: Compute the modular inverse of a number modulo a power of two. Solution: (in Python) def inverse_mod_pow2(a: int, k: int) -> int: """Return x in [0, 2^k) with a*x ≡ 1 (mod 2^k). Requires odd a, k >= 1.""" if k < 1 or a % 2 == 0: raise...
+
+
 [Kind of about the founding of Slough CND (but really about my friend).](https://crookedtimber.org/2026/12/15/kind-of-about-the-founding-of-slough-cnd-but-really-about-my-friend/)
 ---
 
@@ -269,14 +293,6 @@ Recently on a Finite Group monthly livestream, I set Matthew Scroggs some old pu
 The Aperiodical --- 11/27/2026
 
 In which David Benjamin takes us on a whistle-stop tour of big numbers, immense numbers and the infinite, including stops at Hilbert’s Hotel, Leibniz’s series for pi and Gabriel’s Horn. All aboard! How big is a trillion? A recent article stated...
-
-
-[Opening a sealed box: a MathsJam competition](https://aperiodical.com/2026/11/opening-a-sealed-box-a-mathsjam-competition/)
----
-
-The Aperiodical --- 11/26/2026
-
-The MathsJam weekend includes, among many fun mathematical delights, a Competition Competition. Attendees bring and enter a competition of their own design, which other attendees can enter, and the best competitions win prizes. I provided a...
 
 
 [VP ≠ VNP](https://blog.computationalcomplexity.org/feeds/232253208386917045/comments/default)
@@ -781,20 +797,4 @@ title: Predictability layout: microblog category: microblog tags: zen poetry —
 The Universe of Discourse --- 8/21/2026
 
 Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games with no coins Productive programs and well-founded orders In part 4,...
-
-
-[The Contingent HOD Dichotomy, CUNY Logic Workshop, October 2026](https://jdh.hamkins.org/the-contingent-hod-dichotomy-cuny-logic-workshop-october-2026/)
----
-
-Joel David Hamkins --- 8/21/2026
-
-This will be a talk for the CUNY Logic Workshop, 23 October 2026, 2pm, at the CUNY Graduate Center in midtown Manhattan. The Contingent HOD Dichotomy Joel David Hamkins, O’Hara Professor of Logic, University of Notre Dame Abstract: We shall …...
-
-
-[The road to epsilon-zero: Productive programs and well-founded orders](https://blog.plover.com/2026/08/13)
----
-
-The Universe of Discourse --- 8/13/2026
-
-Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games without the coins Previously we saw how to interpret the difficult-seeming...
 
