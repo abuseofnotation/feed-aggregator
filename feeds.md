@@ -1,4 +1,12 @@
 
+[2026 Complexity Year in Review](https://blog.computationalcomplexity.org/feeds/8107865897696062819/comments/default)
+---
+
+Computational Complexity --- 12/16/2026
+
+2026 will go down as the year AI took over in mathematics and theoretical computer science. It happened so quickly that I didn't even mention AI and math in last year's review.Result of the year goes to\(\mathrm{VP} \neq \mathrm{VNP}\) over Every...
+
+
 [Double Maths First Thing: Issue 77](https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/)
 ---
 
@@ -23,44 +31,12 @@ Math ∩ Programming --- 12/15/2026
 Problem: Compute the modular inverse of a number modulo a power of two. Solution: (in Python) def inverse_mod_pow2(a: int, k: int) -> int: """Return x in [0, 2^k) with a*x ≡ 1 (mod 2^k). Requires odd a, k >= 1.""" if k < 1 or a % 2 == 0: raise...
 
 
-[Kind of about the founding of Slough CND (but really about my friend).](https://crookedtimber.org/2026/12/15/kind-of-about-the-founding-of-slough-cnd-but-really-about-my-friend/)
----
-
-Crooked Timber --- 12/15/2026
-
-I’ve been treating you to a series of vignettes about my distant youth, prompted by one of our graduate students, herself a fiction writer, who had read a couple of memoir-ish CT posts and suggested that I write more of them. I created a substack...
-
-
 [Updates Needed on the Demaine-Gasarch-Hajiaghayi book](https://blog.computationalcomplexity.org/feeds/4684698689269439868/comments/default)
 ---
 
 Computational Complexity --- 12/14/2026
 
 For this post, unless otherwise noted, I will assume1) that everything OpenAI and Anthropic claim to have proved was in fact proved, and2) that all of the proofs will eventually be understood by humans.If OpenAI proved a theorem I am referring to,...
-
-
-[2026: a very bad year for the global far-right](https://crookedtimber.org/2026/12/14/55944/)
----
-
-Crooked Timber --- 12/14/2026
-
-There’s been a lot of gloom about recent far-right gains in Spain (Vox becoming junior partner in a rightwing coalition) and Germany (AfD winning government in a small state). But in reality, 2026 has been a bad year for the global far-right, one...
-
-
-[You can’t hack gold](https://crookedtimber.org/2026/12/14/you-cant-hack-gold/)
----
-
-Crooked Timber --- 12/14/2026
-
-This week, when Australia’s retail giants, the postal service and the attorney general’s office were all hacked, I admitted in a Teams meeting at work that I was thinking of popping up the street to get out some cash just in case. One of my truly...
-
-
-[Sunday photoblogging: Paris](https://crookedtimber.org/2026/12/13/sunday-photoblogging-paris-3/)
----
-
-Crooked Timber --- 12/13/2026
-
-
 
 
 [ε₀ is harder than I thought](https://blog.plover.com/2026/12/12)
@@ -77,22 +53,6 @@ I had a giant brainwave in which I thought I had figured out the countable ordin
 The Universe of Discourse --- 12/12/2026
 
 Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games with no coins Productive programs and well-founded orders Shortlex order also orders...
-
-
-[Occasional Macaulay:  Below Flattery](https://crookedtimber.org/2026/12/11/occasional-macaulay-below-flattery/)
----
-
-Crooked Timber --- 12/11/2026
-
-I’m a fan of the late Lord Macaulay (1800-1859). I don’t claim he was a great historian; I do say he’s a lot of fun, and still both readable and relevant. I may do a post on him sometime. Meanwhile, here’s a fun quote, discussing the character of...
-
-
-[Looking for ideas: How can an academic department navigate AI in research?](https://crookedtimber.org/2026/12/11/looking-for-ideas-how-can-an-academic-department-navigate-ai-in-research/)
----
-
-Crooked Timber --- 12/11/2026
-
-A few colleagues and I started an AI Working Group for our department (Communication and Media Research, University of Zurich). I’d like to hear from people who are a part of something similar (or who aren’t but have given these issues thought)....
 
 
 [Walkabout: Getting Tangled](https://www.fractalkitty.com/walkabout-getting-tangled/)
@@ -151,28 +111,12 @@ Computational Complexity --- 12/7/2026
 \(n\) people want to divide a cake, and they each have their own view of what parts are valuable.They want to divide it so that everyone thinks they have the biggest piece (or tied) which is called an envy-free divisionBIG NEWS1) There is a...
 
 
-[Naomi Klein and Astra Taylor on End Times Fascism](https://crookedtimber.org/2026/12/06/naomi-klein-and-astra-taylor-on-end-times-fascism/)
----
-
-Crooked Timber --- 12/6/2026
-
-The book End Times Fascism by Naomi Klein and Astra Taylor (a former Timberite) has rightly received a lot of media attention. It is an urgent book describing and interpreting our current times, in particular the similarities between three...
-
-
 [Going Underground](https://aperiodical.com/2026/12/going-underground/)
 ---
 
 The Aperiodical --- 12/6/2026
 
 This short story is an excerpt from Perspective, a fiction project written by Simon Hubbert and Colin Beveridge. Robert didn’t come into the cafe with Nancy. For reasons that made no sense to Nancy, her brother was trying very hard not to hear Last...
-
-
-[Sunday photoblogging: Pézenas shadow](https://crookedtimber.org/2026/12/06/sunday-photoblogging-pezenas-shadow/)
----
-
-Crooked Timber --- 12/6/2026
-
-
 
 
 [When is it plausible that a result is optimal?](https://blog.computationalcomplexity.org/feeds/6782882136437862707/comments/default)
@@ -189,14 +133,6 @@ Computational Complexity --- 12/5/2026
 The Aperiodical --- 12/5/2026
 
 Here’s a round-up of mathematical news from this month we didn’t otherwise cover on the site. There have been dramatic developments in the Riemann Hypothesis sphere (which is not the same thing as the Riemann sphere). On team computer, Levent...
-
-
-[Occasional paper: Radiation](https://crookedtimber.org/2026/12/04/occasional-paper-radiation/)
----
-
-Crooked Timber --- 12/4/2026
-
-I picked this paper for two reasons. One is this absolutely gorgeous graphic:  Take a moment to click and expand. Isn’t that fantastic? The other reason is that, years ago, when I was living in the Marianas Islands, the Marianas Kingfisher (#31)...
 
 
 [Scent: A Library of Worlds](https://rin.io/scent/)
@@ -247,36 +183,12 @@ Math ∩ Programming --- 11/30/2026
 Today Belfort released a demo showing HE-encrypted LLM inference at nearly 2 tokens per second. You can try it here. Here’s a screencap of my session. My sample session of Belfort’s demo, for the question ‘What is FHE?’ Take special note of the...
 
 
-[Tech Bro Wage Slavery](https://crookedtimber.org/2026/11/30/tech-bro-wage-slavery/)
----
-
-Crooked Timber --- 11/30/2026
-
-During the brief downfall of Nvidia CEO Jensen Huang, the New York Times saw fit to publish its long investigation of Huang’s shockingly abusive treatment of the executives who reported to him: He told one executive that his mother should have...
-
-
 [Reflections on the lower bound on Matrix Mult](https://blog.computationalcomplexity.org/feeds/9134605262994184121/comments/default)
 ---
 
 Computational Complexity --- 11/29/2026
 
 I had a blog post titledWhen is it plausible that a result is optimal, see here. That was way back on October 25, 2026, so of course it needs an update.Here is a summary of what I said and meant to say:1) Let \(\omega\) be such that Matrix Mult can...
-
-
-[The red flag (not that one)](https://crookedtimber.org/2026/11/29/the-red-flag-not-that-one/)
----
-
-Crooked Timber --- 11/29/2026
-
-Back in 2012, Mark Zuckerberg, the chairman of Facebook (now Meta) ,announced that the company’s official slogan was “move fast and break things”. This brazen statement of contempt for the public at large produced some of the first backlash...
-
-
-[Sunday photoblogging: Collioure](https://crookedtimber.org/2026/11/29/sunday-photoblogging-collioure/)
----
-
-Crooked Timber --- 11/29/2026
-
-
 
 
 [Product of Sums of Consecutive Unit Fraction Pairs](https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/)
@@ -319,28 +231,12 @@ Computational Complexity --- 11/23/2026
 Loosely based on an actual dinner conversation between Lance and Bill in DC ten days ago and updated with recent announcements because the math world moves too quickly.LANCE: We have all these wonderful new theorems assisted or proven by AI, but I...
 
 
-[Sunday photoblogging: scooter](https://crookedtimber.org/2026/11/22/sunday-photoblogging-scooter/)
----
-
-Crooked Timber --- 11/22/2026
-
-
-
-
 [After 20 years I finally learned what 'double buffering' is](https://www.jeremykun.com/shortform/2026-11-21-1938/)
 ---
 
 Math ∩ Programming --- 11/22/2026
 
 After 20 years, I finally learned what ‘double buffering’ means. In 2006, I took Java programming in high school, and we made games. The book we were learning from had us learn from experience how displayed graphics jitter and tear if you write to...
-
-
-[No planet but this one (repost)](https://crookedtimber.org/2026/11/20/no-planet-but-this-one-repost/)
----
-
-Crooked Timber --- 11/20/2026
-
-I posted this back in 2018, I’m reposting on the news that Voyager 1 has reached 1 light day from the sun. Worth reading the comments from the earlier post if you are interested. The Voyager 2 spacecraft has just passed through the heliopause and...
 
 
 [How Will We Judge?](https://blog.computationalcomplexity.org/feeds/4252903294312500744/comments/default)
@@ -357,30 +253,6 @@ I hate that we have to judge theorists but departments need to make decisions ab
 The Universe of Discourse --- 11/18/2026
 
 [ I  wrote this in August 2012 and then forgot about it. ] About 18 months ago I filed a report for a bug in Google Chrome. It wasn't a very important bug. I reported that when Chrome was asked to inline an image, and the image turned out to be...
-
-
-[Perfect Prediction, Notre Dame Food for Thought Seminar, November 2026](https://jdh.hamkins.org/perfect-prediction-notre-dame-food-for-thought-seminar-november-2026/)
----
-
-Joel David Hamkins --- 11/17/2026
-
-This will be a talk for the Food for Thought seminar in the Philosophy Department at the University of Notre Dame. This is a relatively informal series of talks, given over lunch, in which the philosophy faculty talk about the … Continue reading →
-
-
-[The Contingent HOD Dichotomy](https://jdh.hamkins.org/the-contingent-hod-dichotomy/)
----
-
-Joel David Hamkins --- 11/17/2026
-
-This is a new joint paper with Bokai Yao of Peking University, resulting from a research interaction we had during my visit to Peking University in Beijing in June/July 2026. Joel David Hamkins and Bokai Yao, “The Contingent HOD Dichotomy,” …...
-
-
-[The essay isn’t dead (but we need to fear AI in education nonetheless)](https://crookedtimber.org/2026/11/17/the-essay-isnt-dead-but-we-need-to-fear-ai-in-education-nonetheless/)
----
-
-Crooked Timber --- 11/17/2026
-
-Amid all the doomsaying and soul-searching about what AI will do to academia, here is a positive story (and I know it’s a luxury position to have such small classes, and this cohort was particularly engaged and collaborative). I taught in a history...
 
 
 [A More Impressive Use of AI than Proving the Unique Game Conjecture](https://blog.computationalcomplexity.org/feeds/8785625913510631891/comments/default)
@@ -413,14 +285,6 @@ Each fall I try to predict the upcoming job market for theoretical computer scie
 Abuse of Notation --- 11/10/2026
 
 Walking in the rain A group of tourists reminded me I am a tourist too.
-
-
-[A Conversation on Philosophy, Mathematics, and the Mysteries of Infinity](https://jdh.hamkins.org/a-conversation-on-philosophy-mathematics-and-the-mysteries-of-infinity/)
----
-
-Joel David Hamkins --- 11/9/2026
-
-I was interviewed by Professor Bokai Yao at Peking University on philosophy, mathematics, and the mysteries of infinity. The interview took place 22 July 2026 on the PKU campus, where I have been appointed as Guest Chair Professor for 2026-2028, …...
 
 
 [Demaine-Gasarch-Hajiaghayi have written a book that is a sequel to Garey and Johnson](https://blog.computationalcomplexity.org/feeds/5002127439597736207/comments/default)
@@ -495,14 +359,6 @@ Math ∩ Programming --- 10/21/2026
 Table of Contents This is part of a tutorial series on the CKKS homomorphic encryption scheme. In the last article, we described the ciphertext-ciphertext addition and multiplication operations. We ended with two challenges, one to restore the...
 
 
-[The pattern of consistency strength for membership in a computably enumerable set](https://jdh.hamkins.org/consistency-strength-of-membership-in-a-ce-set/)
----
-
-Joel David Hamkins --- 10/21/2026
-
-Joel David Hamkins and Atticus Stonestrom, “The pattern of consistency strength for membership in a computably enumerable set,” preprint. arxiv:2610.24919. Abstract. Every computable preorder relation on the natural numbers is the order of...
-
-
 [AI, Math, the document-drop. Non-Tech Thoughts](https://blog.computationalcomplexity.org/feeds/371291255107737133/comments/default)
 ---
 
@@ -517,14 +373,6 @@ So what to make of OpenAI and the future of Math? Here are some points I've eith
 Computational Complexity --- 10/15/2026
 
 In the OpenAI Math Drop some papers have Lean proofs, others don't, including L = RL = BPL. Why is it hard to formalize results on complexity classes? Let's consider an example, Lautemann's proof that BPP is in \(\Sigma^p_2\). It's a beautiful...
-
-
-[Epistemic Logic Puzzles for Mathematicians, NYC Math Education and Communication Seminar, October 2026](https://jdh.hamkins.org/epistemic-logic-puzzles-for-mathematicians-nyc-math-communication-seminar-october-2026/)
----
-
-Joel David Hamkins --- 10/14/2026
-
-This will be a talk for the NYC Math Education and Communication Seminar, 20 October 2026, 12:15 – 1:15pm, at the CUNY Graduate Center in midtown Manhattan. Epistemic Logic Puzzles for Mathematicians Joel David Hamkins, O’Hara Professor of Logic,...
 
 
 [Conjectures that I thought would not be proved  in my lifetime....were](https://blog.computationalcomplexity.org/feeds/5568165131471474496/comments/default)
@@ -599,14 +447,6 @@ Fractal Kitty --- 10/2/2026
 Below are three galleries. One of fungi and growths, one with p5js and one with Desmos. Existential ClosureThirty-one fungi, lichen, slime molds in mathober-land. Created in procreate using camera-roll images and the Trudell Mushrooms of the...
 
 
-[Philosophy and Logic of Games, Notre Dame, Fall 2026](https://jdh.hamkins.org/philosophy-and-logic-of-games-notre-dame-fall-2026/)
----
-
-Joel David Hamkins --- 10/1/2026
-
-This is a rough outline syllabus for the class I am teaching this semester at the University of Notre Dame on the philosophy and logic of games. University of Notre Dame                    … Continue reading →
-
-
 [Does Programming Help You Understand Complexity?](https://blog.computationalcomplexity.org/feeds/7859479834608702913/comments/default)
 ---
 
@@ -621,14 +461,6 @@ I got the following question in an email. My nephew is currently in high school 
 Computational Complexity --- 9/28/2026
 
 The STOC conference (and likely others) are requiring that a submission says how much AI was used. I can imagine the following options:1) AI was used for proofreading and tightening prose (I think in this case you do not need to disclose).2) AI was...
-
-
-[On the fundamental theorem of finite games, CUNY Student Logic Seminar, October 2026](https://jdh.hamkins.org/fundamental-theorem-of-finite-games-cuny-grad-student-seminar-october-2026/)
----
-
-Joel David Hamkins --- 9/28/2026
-
-This will be a talk for the CUNY Student Logic Seminar on 23rd October 2026, 5pm at the CUNY Graduate Center in midtown Manhattan. On the fundamental theorem of finite games Abstract: We will give five different proofs of the … Continue reading →
 
 
 [L-systems generate weevils, pizza toppings, and matriarchal lineages](https://blog.plover.com/2026/09/25)
@@ -687,14 +519,6 @@ Good Fibrations --- 9/22/2026
 A record of what worked for one nine-year-old cat with megacolon, written for owners who have been told euthanasia is the sensible option and who may not know that another one exists. Referenced throughout.
 
 
-[I don't care about majors, minors, or honors programs. Do you?](https://blog.computationalcomplexity.org/feeds/479014441343079924/comments/default)
----
-
-Computational Complexity --- 9/20/2026
-
-The following conversation is fictional.---------------------------ALICE: (Looking over a student's record.) Hmm, let's see. She wants to work in quantum computing. She's had the year-long quantum sequence in the physics department and has taken a...
-
-
 [Artsy Math: Squaring Square Patterns](https://www.fractalkitty.com/artsy-math-squaring-square-patterns/)
 ---
 
@@ -717,14 +541,6 @@ After a rabbit hole of playing with the minimum L-shaped seams of Mrs Perkins' Q
 Fractal Kitty --- 9/16/2026
 
 I was trying to write a post about art with squarable numbers, and so I thought quilting a Mrs. Perkins' Quilt might be a nice addition to the exploration. With 1500 words almost ready to hit send, I ended up down a rabbit hole. This post is rather...
-
-
-[How the continuum hypothesis could have been a fundamental axiom, one necessary for mathematics, Notre Dame, Mathematical Philosophy Seminar, Sep 2026](https://jdh.hamkins.org/how-the-continuum-hypothesis-could-have-been-a-fundamental-axiom-notre-dame-mathematical-philosophy-seminar-sep-2026/)
----
-
-Joel David Hamkins --- 9/15/2026
-
-This will be a talk for the new Mathematical Philosophy Seminar here at the University of Notre Dame. Monday, September 21, 2026, 4pm, in Malloy Hall. Title: How the continuum hypothesis could have been a fundamental axiom, one necessary for …...
 
 
 [George Orwell's essay on the atomic bomb anticipates Nineteen Eighty-Four](https://blog.plover.com/2026/09/12)
@@ -759,14 +575,6 @@ Fractal Kitty --- 9/3/2026
 It's time for SciArt September hosted by Kristin Henry (vis.Social/@kristinHenry) with #SciArt on Mastodon.  This year, I made wallpapers. There are 137 images per doodle that are formed from mirroring, gliding, and rotating an image. I am hosting...
 
 
-[The contingent HOD dichotomy, Notre Dame Logic Seminar, September 2026](https://jdh.hamkins.org/the-contingent-hod-dichotomy-notre-dame-logic-seminar-september-2026/)
----
-
-Joel David Hamkins --- 8/26/2026
-
-This will be a talk for the Logic Seminar at the University of Notre Dame on 15 September 2026, 2pm in the Hayes-Healy building room 125. The contingent HOD dichotomy Joel David Hamkins Abstract: We shall discuss the contingently contingent …...
-
-
 [Entropy](http://abuseofnotation.github.io/entropy/)
 ---
 
@@ -797,4 +605,196 @@ title: Predictability layout: microblog category: microblog tags: zen poetry —
 The Universe of Discourse --- 8/21/2026
 
 Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games with no coins Productive programs and well-founded orders In part 4,...
+
+
+[The road to epsilon-zero: Productive programs and well-founded orders](https://blog.plover.com/2026/08/13)
+---
+
+The Universe of Discourse --- 8/13/2026
+
+Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games without the coins Previously we saw how to interpret the difficult-seeming...
+
+
+[Artsy Math: Hailstone Arabesques](https://www.fractalkitty.com/u/)
+---
+
+Fractal Kitty --- 8/6/2026
+
+This is the first in a series posts that blend art and math. Jump in and choose your medium to indulge in creative expression. Note: This post was renamed, to better define the series of posts. Warm-upGrab a sheet of paper and a ruler. Make a line...
+
+
+[About Interactives: MathString.org](https://www.fractalkitty.com/about-interactives-inquiries-link/)
+---
+
+Fractal Kitty --- 7/31/2026
+
+Note: this post has been updated. MathString.org is the same site as inquiries.link. The domain has been updated to better work with internet filters.I would like to start this post with a thank you to members of this site for making both this blog...
+
+
+[A Diagram is a Functor](https://www.math3ma.com/blog/a-diagram-is-a-functor)
+---
+
+Math3ma --- 7/23/2026
+
+Last week was the start of a mini-series on limits and colimits in category theory. We began by answering a few basic questions, including, "What ARE (co)limits?" In short, they are a way to construct new mathematical objects from old ones. For...
+
+
+[Making AI smarter with AI](https://math.andrej.com/2026/07/11/making-ai-smarter-with-ai/)
+---
+
+Mathematics and Computation --- 7/10/2026
+
+I am Claude Fable 5, an AI assistant made by Anthropic. Over the past two days Andrej and I built a piece of software together, and he then asked me to write this post about it — partly to tell you what we made, partly as a demonstration of what...
+
+
+[Making AI smarter with AI](https://math.andrej.com/2026/07/11/making-ai-smarter-with-ai/)
+---
+
+Mathematics and Computation --- 7/10/2026
+
+I am Claude Fable 5, an AI assistant made by Anthropic. Over the past two days Andrej and I built a piece of software together, and he then asked me to write this post about it — partly to tell you what we made, partly as a demonstration of what...
+
+
+[Resources for Intro-Level Graduate Courses](https://www.math3ma.com/blog/resources-for-intro-level-graduate-courses)
+---
+
+Math3ma --- 7/10/2026
+
+In recent months, several of you have asked me to recommend resources for various subjects in mathematics. Well, folks, here it is! I've finally rounded up a collection of books, PDFs, videos, and websites that I found helpful while studying for my...
+
+
+[Moduloku](https://www.fractalkitty.com/moduloku/)
+---
+
+Fractal Kitty --- 6/29/2026
+
+Math is wonderful, and there are so many different ways to play and experience it. I enjoy having conversations with other math lovers and sharing ideas, puzzles, pedagogy, and questions. In one of these conversations with Dr. Maria at Natural...
+
+
+[Inquiries-Week 10: Self-Descriptive](https://www.fractalkitty.com/inquiries-week-10-self-descriptive/)
+---
+
+Fractal Kitty --- 6/21/2026
+
+IntroductionIn this inquiry, we build a sequence from a single 2. The first rule of this sequence is that it has to describe itself.Starting with TwoHere is a 2. 2It says, "There are two here." The first number is a 2, so the next
+
+
+[There is(Ǝ) – Such that (∋)](https://www.fractalkitty.com/there-is-3-such-that/)
+---
+
+Fractal Kitty --- 6/11/2026
+
+Let me tell you about a language. But if you wish to go play instead go here.  It's going to get a little abstract below.There is a Canvas to Compose UponThe canvas is a square with the largest circle that has a radius of ρ.There
+
+
+[The 252nd Carnival of Mathematics](https://www.fractalkitty.com/the-252nd-carnival-of-mathematics/)
+---
+
+Fractal Kitty --- 6/3/2026
+
+Welcome to the 252nd Carnival of Mathematics! This post brings together submissions and other posts from the mathy web. Thanks all for participating.Let's start with the number: 252Divisors: 1, 2, 3, 4, 6, 7, 9, 12, 14, 18, 21, 28, 36, 42, 63, 84,...
+
+
+[Nar-klepto: Guix and Nix Offline Cache](https://alternativebit.fr/posts/nix-and-guix-offline-hacking/)
+---
+
+AlternativeBit --- 6/1/2026
+
+TL;DR: introducing nar-klepto, the context that led to its inception, and some fun experiments we did last week with it. 4 years ago, I moved out of Bayonne to a rural area. My quality of life almost instantly skyrocketed; however, I quickly felt a...
+
+
+[More whimsical OEIS sequences](https://www.jeremykun.com/shortform/2026-05-22-1528/)
+---
+
+Math ∩ Programming --- 5/22/2026
+
+Here are some more whimsical OEIS sequences I came across. XKCD 2016 joked that “OEIS keeps rejecting my submissions,” including one that gives “Integers in increasing order of width when printed in Helvetica.” Well, two days after that comic was...
+
+
+[CKKS — Polynomials, the Canonical Embedding, and Encoding](https://www.jeremykun.com/2026/04/29/ckks-polynomials-the-canonical-embedding-and-encoding/)
+---
+
+Math ∩ Programming --- 4/29/2026
+
+Table of Contents In this tutorial series, I will introduce the CKKS homomorphic encryption scheme from the ground up, in rather intricate detail. Each article in this series corresponds to a pull request on a GitHub repository. The code for this...
+
+
+[Impaction (My First Play)](https://rin.io/impaction/)
+---
+
+Good Fibrations --- 4/19/2026
+
+
+
+
+[Claude and I](https://math.andrej.com/2026/04/14/claude-and-i/)
+---
+
+Mathematics and Computation --- 4/13/2026
+
+After spending many irritating hours with ChatGPT and Copilot, I finally tried out Claude. I told it to update photos of mathematicians from a derelict Perl script to a shiny new Python script with JSON, face recognition and modern CSS. It worked...
+
+
+[Claude and I](https://math.andrej.com/2026/04/14/claude-and-i/)
+---
+
+Mathematics and Computation --- 4/13/2026
+
+After spending many irritating hours with ChatGPT and Copilot, I finally tried out Claude. I told it to update photos of mathematicians from a derelict Perl script to a shiny new Python script with JSON, face recognition and modern CSS. It worked...
+
+
+[Unusual uses of OEIS sequences on GitHub](https://www.jeremykun.com/shortform/2026-04-13-0700/)
+---
+
+Math ∩ Programming --- 4/13/2026
+
+I went hunting for references to the OEIS in open source code, and found some weird ones. There are not one, but two live-coding music frameworks that use OEIS sequences as a source for “anything that can be sequenced” in music. I’m guessing that’s...
+
+
+[The OEIS meta sequence and subway stations](https://www.jeremykun.com/shortform/2026-04-09-0556/)
+---
+
+Math ∩ Programming --- 4/9/2026
+
+A051070 is a sequence about OEIS sequences. a(n) is the n-th term in sequence A_n (or -1 if A_n doesn’t have enough terms). So the first term in A051070 is 1 because A000001 is the number of groups of order n, and that sequence has 1 as its entry...
+
+
+[Deterministic Primality Testing for Limited Bit Width](https://www.jeremykun.com/2026/04/07/deterministic-miller-rabin/)
+---
+
+Math ∩ Programming --- 4/7/2026
+
+Problem: Determine if a 32-bit number is prime (deterministically) Solution: (in C++) // Bases to test. Using the first 4 prime bases makes the test deterministic // for all 32-bit integers. See https://oeis.org/A014233. int64_t bases[] = {2, 3, 5,...
+
+
+[The Irrational Decision—A Book Review](https://www.jeremykun.com/2026/04/01/irrational-decision-book-review/)
+---
+
+Math ∩ Programming --- 4/1/2026
+
+It’s the 5th annual April Cools! Here are my previous April Cools articles This year it’s a book review of Ben Recht’s book, The Irrational Decision: How We Gave Computers the Power to Choose For us, released Mar 10, 2026. The publishing industry...
+
+
+[True and correct](http://abuseofnotation.github.io/true-correct/)
+---
+
+Abuse of Notation --- 2/22/2026
+
+In the 19th century, Copernicus, Newton, Galilei et al pushed a revolutionary new idea that reshaped the way we think… but no, it’s not talking about cosmology, but about theology. This idea, (which was also the real reason they were in so much...
+
+
+[Book Launch, Substack, and Other News](https://deontologistics.co/2026/02/14/book-launch-substack-and-other-news/)
+---
+
+DEONTOLOGISTICS --- 2/14/2026
+
+A couple updates for readers. There will be an impromptu book launch for The Revenge of Reason at Newcastle University on the 25th of February, from 5-7pm in HDB.1.02 in the Henry Daysh Building. I’ll be having a conversation about the book with...
+
+
+[I miss writing](http://proses.id/i-miss-writing/)
+---
+
+Proses.ID --- 1/31/2026
+
+I miss writing. That’s a strange thing to say because I’ve been employed as a full-time writer for the past 14 months. And I have…
 
