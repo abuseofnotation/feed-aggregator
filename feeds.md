@@ -1,18 +1,18 @@
 
+[2026 Complexity Year in Review](https://blog.computationalcomplexity.org/feeds/8107865897696062819/comments/default)
+---
+
+Computational Complexity --- 12/18/2026
+
+2026 will go down as the year AI took over in mathematics and theoretical computer science. It happened so quickly that I didn't even mention AI and math in last year's review.Result of the year goes to\(\mathrm{VP} \neq \mathrm{VNP}\) over Every...
+
+
 [Rethinking the economy – 2026 events](https://crookedtimber.org/2026/12/17/rethinking-the-economy-2026-events/)
 ---
 
 Crooked Timber --- 12/17/2026
 
 In 2026, I’ve been to four major international ‘rethinking the economy’ events. While some were more academic, some more political and policy-oriented, and some more civil-society-focused, all four brought these different groups together. Might...
-
-
-[2026 Complexity Year in Review](https://blog.computationalcomplexity.org/feeds/8107865897696062819/comments/default)
----
-
-Computational Complexity --- 12/16/2026
-
-2026 will go down as the year AI took over in mathematics and theoretical computer science. It happened so quickly that I didn't even mention AI and math in last year's review.Result of the year goes to\(\mathrm{VP} \neq \mathrm{VNP}\) over Every...
 
 
 [Double Maths First Thing: Issue 77](https://aperiodical.com/2026/12/double-maths-first-thing-issue-77/)
@@ -28,7 +28,7 @@ Double Maths First Thing should probably do some wrapping Hello! My name is Coli
 
 Fractal Kitty --- 12/16/2026
 
-Imagine a little being made of a mathematical mycelium, formed through knotted layers of connectedness. Within this little life, there is a cavern – a centered space. And from this space, eight hollow arms reach out with their pseudo-sentient...
+Imagine a little being made of a mathematical mycelium, formed through knotted layers of connectedness. Within this little life, there is a cavern – a centered space.
 
 
 [Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
@@ -116,7 +116,7 @@ A few colleagues and I started an AI Working Group for our department (Communica
 
 Fractal Kitty --- 12/10/2026
 
-Let's go for a mathematical walkabout together. This is a rough walk through some patterns I've explored, with no destination, but quite a few connections. Bring a notebook and play along. A CastleYou set out in an open meadow with golden grasses...
+Let's go for a mathematical walkabout together. This is a rough walk through some patterns I've explored, with no destination, but quite a few connections. Bring a notebook and play along. You set out in an open meadow with golden grasses and a...
 
 
 [Cryptography Primer](https://blog.computationalcomplexity.org/feeds/3759666572920574996/comments/default)
@@ -604,7 +604,7 @@ I was going to start with “it has been a while since we had one of these” bu
 
 Fractal Kitty --- 10/2/2026
 
-Below are three galleries. One of fungi and growths, one with p5js and one with Desmos. Existential ClosureThirty-one fungi, lichen, slime molds in mathober-land. Created in procreate using camera-roll images and the Trudell Mushrooms of the...
+Below are three galleries. One of fungi and growths, one with p5js and one with Desmos. Thirty-one fungi, lichen, slime molds in mathober-land. Created in procreate using camera-roll images and the Trudell Mushrooms of the Pacific Northwest guide.
 
 
 [Philosophy and Logic of Games, Notre Dame, Fall 2026](https://jdh.hamkins.org/philosophy-and-logic-of-games-notre-dame-fall-2026/)
@@ -700,7 +700,7 @@ A record of what worked for one nine-year-old cat with megacolon, written for ow
 
 Fractal Kitty --- 9/19/2026
 
-This is the second in a series of posts that blend art and math. Jump in and choose your medium to indulge in creative expression. Many have played with this through the years; a list of references is at the bottom. Thanks to Steve Heller for...
+This is the second in a series of posts that blend art and math. Come up with your method to construct a pattern by dividing and/or joining squares. You can do this through folding paper, watercolors, quilting, or whatever medium suits you.
 
 
 [Mrs Perkins' Quilt](https://www.fractalkitty.com/mrs-perkins-quilt/)
@@ -708,7 +708,7 @@ This is the second in a series of posts that blend art and math. Jump in and cho
 
 Fractal Kitty --- 9/18/2026
 
-After a rabbit hole of playing with the minimum L-shaped seams of Mrs Perkins' Quilts, I submitted the related sequence to the Online Encyclopedia of Integer Sequences (OEIS) for consideration. Then, I washed, pressed, cut, sewed, ripped stitches,...
+I washed, pressed, cut, sewed, ripped stitches, then sewed, then pressed a mini-quilt for the 13x13 Mrs Perkins' Quilt – and here it is. I chose to do this as a mini-quilt, by hand.
 
 
 [Rabbit Hole: Minimum L-seams](https://www.fractalkitty.com/rabbit-hole-minimum-l-seams/)
@@ -716,7 +716,7 @@ After a rabbit hole of playing with the minimum L-shaped seams of Mrs Perkins' Q
 
 Fractal Kitty --- 9/16/2026
 
-I was trying to write a post about art with squarable numbers, and so I thought quilting a Mrs. Perkins' Quilt might be a nice addition to the exploration. With 1500 words almost ready to hit send, I ended up down a rabbit hole. This post is rather...
+I was trying to write a post about art with squarable numbers, and so I thought quilting a Mrs. Perkins' Quilt might be a nice addition to the exploration. I ended up down a rabbit hole. For any optimal Mrs. Perkins' Quilt of side n, what is the...
 
 
 [How the continuum hypothesis could have been a fundamental axiom, one necessary for mathematics, Notre Dame, Mathematical Philosophy Seminar, Sep 2026](https://jdh.hamkins.org/how-the-continuum-hypothesis-could-have-been-a-fundamental-axiom-notre-dame-mathematical-philosophy-seminar-sep-2026/)
@@ -740,7 +740,7 @@ Lately I've been reading Orwell's collected work from 1945–1950, which was bei
 
 Fractal Kitty --- 9/10/2026
 
-Are you ready? October is right around the corner and you know what that means? Mathober! This years prompts are on the website mathober.com and below. If you are new to Mathober, no worries, you can jump right in. Each day there is a word or...
+Are you ready? October is right around the corner and you know what that means? Mathober! Each day there is a word or phrase for you to ponder, research, contemplate, and be creative with. You can use any medium, do as many or few prompts as you...
 
 
 [Updates on HEIR, the homomorphic encryption compiler project](https://www.jeremykun.com/2026/09/04/updates-on-heir-homomorphic-encryption/)
