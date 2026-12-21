@@ -1,4 +1,12 @@
 
+[Sunday photoblogging: Beaumaris chapel](https://crookedtimber.org/2026/12/20/sunday-photoblogging-beaumaris-chapel/)
+---
+
+Crooked Timber --- 12/20/2026
+
+
+
+
 [2026 Complexity Year in Review](https://blog.computationalcomplexity.org/feeds/8107865897696062819/comments/default)
 ---
 
@@ -349,14 +357,6 @@ Crooked Timber --- 11/22/2026
 Math ∩ Programming --- 11/22/2026
 
 After 20 years, I finally learned what ‘double buffering’ means. In 2006, I took Java programming in high school, and we made games. The book we were learning from had us learn from experience how displayed graphics jitter and tear if you write to...
-
-
-[No planet but this one (repost)](https://crookedtimber.org/2026/11/20/no-planet-but-this-one-repost/)
----
-
-Crooked Timber --- 11/20/2026
-
-I posted this back in 2018, I’m reposting on the news that Voyager 1 has reached 1 light day from the sun. Worth reading the comments from the earlier post if you are interested. The Voyager 2 spacecraft has just passed through the heliopause and...
 
 
 [How Will We Judge?](https://blog.computationalcomplexity.org/feeds/4252903294312500744/comments/default)
