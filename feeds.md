@@ -1,4 +1,20 @@
 
+[The neo-Australian school of economics](https://crookedtimber.org/2026/12/21/the-neo-australian-school-of-economics/)
+---
+
+Crooked Timber --- 12/21/2026
+
+Answering a challenge from Justin Wolfers My US-based compatriot Justin Wolfers, after critically assessing Modern Monetary Theory1, has issued a (jocular) challenge to develop a neo-Australian school of economics. I’m not big on “schools of...
+
+
+[How to fight fascism, in the 1930s and today?](https://crookedtimber.org/2026/12/21/how-to-fight-fascism-in-the-1930s-and-today/)
+---
+
+Crooked Timber --- 12/21/2026
+
+The autumn of 2026 has been a roller-coaster for those of us following international politics – extreme right-wing and fascist forces* gaining ground in some places, their opponents in others, with no clear trend in sight. So when a book came out...
+
+
 [Sunday photoblogging: Beaumaris chapel](https://crookedtimber.org/2026/12/20/sunday-photoblogging-beaumaris-chapel/)
 ---
 
@@ -295,14 +311,6 @@ Crooked Timber --- 11/29/2026
 Back in 2012, Mark Zuckerberg, the chairman of Facebook (now Meta) ,announced that the company’s official slogan was “move fast and break things”. This brazen statement of contempt for the public at large produced some of the first backlash...
 
 
-[Sunday photoblogging: Collioure](https://crookedtimber.org/2026/11/29/sunday-photoblogging-collioure/)
----
-
-Crooked Timber --- 11/29/2026
-
-
-
-
 [Product of Sums of Consecutive Unit Fraction Pairs](https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/)
 ---
 
@@ -341,14 +349,6 @@ I’m far removed from CS theory conferences these days, but one 2026 paper insp
 Computational Complexity --- 11/23/2026
 
 Loosely based on an actual dinner conversation between Lance and Bill in DC ten days ago and updated with recent announcements because the math world moves too quickly.LANCE: We have all these wonderful new theorems assisted or proven by AI, but I...
-
-
-[Sunday photoblogging: scooter](https://crookedtimber.org/2026/11/22/sunday-photoblogging-scooter/)
----
-
-Crooked Timber --- 11/22/2026
-
-
 
 
 [After 20 years I finally learned what 'double buffering' is](https://www.jeremykun.com/shortform/2026-11-21-1938/)
