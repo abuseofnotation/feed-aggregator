@@ -1,4 +1,20 @@
 
+[Happy Solstice](https://www.fractalkitty.com/happy-solstice/)
+---
+
+Fractal Kitty --- 12/22/2026
+
+A little wren sits on a tilted earth in a work of digital art for winter solstice.
+
+
+[The Exponential Time Refutation](https://blog.computationalcomplexity.org/feeds/3254656705984379798/comments/default)
+---
+
+Computational Complexity --- 12/22/2026
+
+In this week's big news (though it's only Wednesday), OpenAI announced a proof that the exponential-time hypothesis is false, with a Lean proof. Later Anthropic released their own paper. Ryan O'Donnell and Shiva Kintali posted follow-up proofs,...
+
+
 [The neo-Australian school of economics](https://crookedtimber.org/2026/12/21/the-neo-australian-school-of-economics/)
 ---
 
@@ -471,14 +487,6 @@ Computational Complexity --- 11/1/2026
 (Throughout this post I will assume that the recent results by OpenAI and Anthropic contain correct proofs of what they claim.)I wrote the following about 2 years ago but did not post it. It's dated, but that's the point.BEGIN DOCUMENT FROM TWO...
 
 
-[The Exponential Time Refutation](https://blog.computationalcomplexity.org/feeds/3254656705984379798/comments/default)
----
-
-Computational Complexity --- 10/30/2026
-
-In this week's big news (though it's only Wednesday), OpenAI announced a proof that the exponential-time hypothesis is false, with a Lean proof. Later Anthropic released their own paper. Ryan O'Donnell and Shiva Kintali posted follow-up proofs,...
-
-
 [An Obituary for Iliya and Milka](http://abuseofnotation.github.io/obituary/)
 ---
 
@@ -789,12 +797,4 @@ About all the terrible things right now that are happening, what can you do? (be
 Abuse of Notation --- 8/26/2026
 
 title: Predictability layout: microblog category: microblog tags: zen poetry — Reality is getting less and less predictable. At one point the wine is tasty, the next it makes me sick.
-
-
-[The road to epsilon-zero: Shortlex order also orders sequences of numbers](https://blog.plover.com/2026/08/21)
----
-
-The Universe of Discourse --- 8/21/2026
-
-Previously: Ordinal numbers and basic set theory Ordinals as nim-heaps Nim always ends, even with infinite ordinals Infinite Nim as a coin-moving game Coin-moving games with no coins Productive programs and well-founded orders In part 4,...
 
