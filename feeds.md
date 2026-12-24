@@ -1,4 +1,12 @@
 
+[Double Maths First Thing: Issue 78](https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/)
+---
+
+The Aperiodical --- 12/23/2026
+
+Double Maths First Thing is hanging up its stocking on the wall Hello! My name is Colin and I am a mathematician on a mission to spread the joy and love you can find in doing and thinking about maths, a Santa Claus with a slide rule rather than a...
+
+
 [Happy Solstice](https://www.fractalkitty.com/happy-solstice/)
 ---
 
@@ -333,14 +341,6 @@ Back in 2012, Mark Zuckerberg, the chairman of Facebook (now Meta) ,announced th
 The Aperiodical --- 11/28/2026
 
 Recently on a Finite Group monthly livestream, I set Matthew Scroggs some old puzzles and he came up with computational solutions to these (video here, paywalled). One of the puzzles was the Archimedes Cattle Problem and after the stream I was...
-
-
-[Large numbers and Infinity](https://aperiodical.com/2026/11/large-numbers-and-infinity/)
----
-
-The Aperiodical --- 11/27/2026
-
-In which David Benjamin takes us on a whistle-stop tour of big numbers, immense numbers and the infinite, including stops at Hilbert’s Hotel, Leibniz’s series for pi and Gabriel’s Horn. All aboard! How big is a trillion? A recent article stated...
 
 
 [VP ≠ VNP](https://blog.computationalcomplexity.org/feeds/232253208386917045/comments/default)
