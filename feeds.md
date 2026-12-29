@@ -1,4 +1,12 @@
 
+[On Wokeness and Relativism](https://crookedtimber.org/2026/12/28/on-wokeness-and-relativism/)
+---
+
+Crooked Timber --- 12/28/2026
+
+You have probably heard this story before: woke activists on campus got hooked on French theorists such as Foucault, Derrida, and Lyotard, lumped together as “postmodernists,” and concluded that all knowledge-claims are relative to one’s political...
+
+
 [Double Maths First Thing: Issue 78](https://aperiodical.com/2026/12/double-maths-first-thing-issue-78/)
 ---
 
@@ -325,14 +333,6 @@ During the brief downfall of Nvidia CEO Jensen Huang, the New York Times saw fit
 Computational Complexity --- 11/29/2026
 
 I had a blog post titledWhen is it plausible that a result is optimal, see here. That was way back on October 25, 2026, so of course it needs an update.Here is a summary of what I said and meant to say:1) Let \(\omega\) be such that Matrix Mult can...
-
-
-[The red flag (not that one)](https://crookedtimber.org/2026/11/29/the-red-flag-not-that-one/)
----
-
-Crooked Timber --- 11/29/2026
-
-Back in 2012, Mark Zuckerberg, the chairman of Facebook (now Meta) ,announced that the company’s official slogan was “move fast and break things”. This brazen statement of contempt for the public at large produced some of the first backlash...
 
 
 [Product of Sums of Consecutive Unit Fraction Pairs](https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/)
