@@ -1,4 +1,20 @@
 
+[A Christmas Rose](https://crookedtimber.org/2026/12/30/a-christmas-rose/)
+---
+
+Crooked Timber --- 12/30/2026
+
+Literally. Was out walking today and came across this little guy: This plant has a bunch of different names, but you may have heard of it as a “Christmas Rose”. That’s because, at least in Central and Northern Europe, it blooms around Christmas or...
+
+
+[Double Maths First Thing: Issue 79](https://aperiodical.com/2026/12/double-maths-first-thing-issue-79/)
+---
+
+The Aperiodical --- 12/30/2026
+
+Double Maths First Thing is providing a valuable service Hello! My name is Colin and I am a mathematician on a mission to spread the joy of doing maths for its own sake, for the love of figuring things out, and – most importantly – to be able to...
+
+
 [On Wokeness and Relativism](https://crookedtimber.org/2026/12/28/on-wokeness-and-relativism/)
 ---
 
@@ -319,28 +335,12 @@ Math ∩ Programming --- 11/30/2026
 Today Belfort released a demo showing HE-encrypted LLM inference at nearly 2 tokens per second. You can try it here. Here’s a screencap of my session. My sample session of Belfort’s demo, for the question ‘What is FHE?’ Take special note of the...
 
 
-[Tech Bro Wage Slavery](https://crookedtimber.org/2026/11/30/tech-bro-wage-slavery/)
----
-
-Crooked Timber --- 11/30/2026
-
-During the brief downfall of Nvidia CEO Jensen Huang, the New York Times saw fit to publish its long investigation of Huang’s shockingly abusive treatment of the executives who reported to him: He told one executive that his mother should have...
-
-
 [Reflections on the lower bound on Matrix Mult](https://blog.computationalcomplexity.org/feeds/9134605262994184121/comments/default)
 ---
 
 Computational Complexity --- 11/29/2026
 
 I had a blog post titledWhen is it plausible that a result is optimal, see here. That was way back on October 25, 2026, so of course it needs an update.Here is a summary of what I said and meant to say:1) Let \(\omega\) be such that Matrix Mult can...
-
-
-[Product of Sums of Consecutive Unit Fraction Pairs](https://aperiodical.com/2026/11/product-of-sums-of-consecutive-unit-fraction-pairs/)
----
-
-The Aperiodical --- 11/28/2026
-
-Recently on a Finite Group monthly livestream, I set Matthew Scroggs some old puzzles and he came up with computational solutions to these (video here, paywalled). One of the puzzles was the Archimedes Cattle Problem and after the stream I was...
 
 
 [VP ≠ VNP](https://blog.computationalcomplexity.org/feeds/232253208386917045/comments/default)
