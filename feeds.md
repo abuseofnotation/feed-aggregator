@@ -1,4 +1,20 @@
 
+[Particularly mathematical New Years Honours 2027](https://aperiodical.com/2026/12/particularly-mathematical-new-years-honours-2027/)
+---
+
+The Aperiodical --- 12/31/2026
+
+The UK Government have announced the latest list of honours, and we’ve taken a look for the particularly mathematical entries. Here is the selection for this year – if you spot any more, let us know in the comments and we’ll add to the list. Get...
+
+
+[2027: the 21st century in its prime](https://aperiodical.com/2026/12/2027-the-21st-century-in-its-prime/)
+---
+
+The Aperiodical --- 12/31/2026
+
+Tuesday 23 March 2027 is an extremely prime date. It’s prime in four different date formats beloved by people who don’t like leading zeros, and also ISO 8601: 23/3/27, 23/3/2027, 3/23/27, 3/23/2027, 2027-03-23. It is the only date in 2027 that does...
+
+
 [A Christmas Rose](https://crookedtimber.org/2026/12/30/a-christmas-rose/)
 ---
 
@@ -301,22 +317,6 @@ My dossier of niche perfumes ranked with the scenes they put me in.
 Computational Complexity --- 12/3/2026
 
 Not all doors are ready to open. Image courtesy of Cliff Pickover.With the proof of the Riemann Hypothesis, the P v NP problem takes its place as the biggest open problem in all of mathematics (if you disagree, that's why we have a comment section)...
-
-
-[Double Maths First Thing: Issue 75](https://aperiodical.com/2026/12/double-maths-first-thing-issue-75/)
----
-
-The Aperiodical --- 12/2/2026
-
-Double Maths First Thing will say this ohmly once Hello! My name is Colin and I am a mathematician on a mission to spread the joy of doing maths for the sake of it and working things out because we can. Right now I’m trying to shake an annoyingly...
-
-
-[Carnival of Maths 257](https://aperiodical.com/2026/12/carnival-of-maths-257/)
----
-
-The Aperiodical --- 12/1/2026
-
-The next issue of the Carnival of Mathematics, rounding up blog posts from the month of November 2026, is now online courtesy of Storm Bear. The Carnival rounds up maths blog posts from all over the internet, including some from our...
 
 
 [Anthropic publishes a (galactic) quasipolynomial time quantum attack on RLWE](https://www.jeremykun.com/shortform/2026-11-30-1600/)
